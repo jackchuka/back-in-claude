@@ -1,12 +1,12 @@
 {
   "state": "free",
   "since": "2026-08-15T22:57:09.728Z",
-  "last_probe": "2026-12-13T02:38:25.310Z",
+  "last_probe": "2026-12-20T07:05:15.030Z",
   "last_result": "ok",
   "consecutive_errors": 0,
   "notified": {
     "limit_reset": "2026-08-15T22:57:09.728Z",
     "auth_failed": null,
-    "liveness": "2026-12-13T02:38:25.310Z"
+    "liveness": "2026-12-20T07:05:15.030Z"
   }
 }
