@@ -38,12 +38,9 @@ updates:
         patterns:
           - "typescript"
           - "oxlint-tsgolint"
-      # oxfmt is pre-1.0: its formatting output shifts between minor versions,
-      # which would reformat the whole tree. Patch-only, and reviewed alone.
-      oxc:
-        patterns:
-          - "oxlint"
-          - "oxfmt"
+      # oxfmt is deliberately not in a group. It is pre-1.0, so a minor bump can
+      # change formatting output and reformat the whole tree; package.json pins
+      # it with ~ and each bump arrives as its own PR to review alone.
 
   # GitHub Actions
   #
